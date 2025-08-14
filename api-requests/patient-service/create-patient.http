@@ -1,0 +1,15 @@
+### Creates a new patient entity
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Joh19n Doe",
+  "email": "1112@gmail.com",
+  "address": "1331 building",
+  "dateOfBirth": "1993-12-17",
+  "registeredDate": "2001-11-07"
+
+
+}
+
+###
